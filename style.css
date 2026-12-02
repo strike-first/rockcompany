@@ -667,7 +667,7 @@ button {
 }
 
 /* =========================================
-   6. GROUP COMPANY — AI & TECH（横幅拡張）
+   6. GROUP COMPANY — AI & TECH（横並び）
 ========================================= */
 .grid-single-col {
   margin-bottom: 24px;
@@ -687,15 +687,27 @@ button {
 }
 
 .rep-box-expanded .rep-columns {
+  display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px 48px;
+  gap: 20px 48px;
+}
+
+.rep-box-expanded .rep-block {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px;
 }
 
 .rep-box-expanded .rep-block h3 {
   font-size: 15px;
   font-weight: 600;
   color: #333333;
-  margin-bottom: 8px;
+  margin-bottom: 0;
+}
+
+.rep-box-expanded .rep-block p {
+  margin: 0;
 }
 
 .rep-link {
@@ -716,6 +728,7 @@ button {
     grid-template-columns: 1fr;
   }
 }
+
 
 /* =========================================
    7. MAILING LIST & LINKS
