@@ -1,0 +1,870 @@
+:root {
+  --bg-body: #efefef;
+  --bg-white: #ffffff;
+  --bg-dark: #222222;
+  --text-dark: #333333;
+  --text-gray: #666666;
+  --text-light: #ffffff;
+  --container-width: 980px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-body);
+  color: var(--text-dark);
+  font-family: "Open Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* =========================================
+   HEADER & HERO
+========================================= */
+.site-header {
+  width: 100%;
+}
+
+.hero-banner {
+  position: relative;
+  width: 100%;
+  height: 360px;
+  overflow: hidden;
+  background-color: #1c1c1c;
+}
+
+.hero-bg-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(105%) brightness(92%);
+  display: block;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.35));
+}
+
+.header-bar {
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+  height: 58px;
+}
+
+.header-bar-inner {
+  position: relative;
+  max-width: var(--container-width);
+  margin: 0 auto;
+  height: 100%;
+  padding: 0 24px 0 156px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* 写真と黒帯にまたがる正方形ロゴ */
+.brand-logo {
+  position: absolute;
+  left: 24px;
+  bottom: 12px;
+  width: 114px;
+  height: 114px;
+  background-color: #080808;
+  border: 2px solid #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+.brand-title {
+  font-family: "Open Sans Condensed", sans-serif;
+  font-size: 27px;
+  font-weight: 300;
+  letter-spacing: 0.16em;
+  color: #ffffff;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.brand-title span {
+  opacity: 0.85;
+  margin-left: 4px;
+}
+
+.social-icons {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.social-icons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  opacity: 0.92;
+  transition: opacity 0.2s;
+}
+
+.social-icons a:hover {
+  opacity: 0.65;
+}
+
+/* NAVIGATION */
+.main-nav {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 28px 24px 26px;
+  display: flex;
+  justify-content: center;
+  gap: 104px;
+}
+
+.main-nav a {
+  font-size: 13px;
+  color: #888888;
+  letter-spacing: 0.03em;
+  transition: color 0.2s;
+}
+
+.main-nav a.active {
+  color: #222222;
+  font-weight: 600;
+}
+
+.main-nav a:hover {
+  color: #222222;
+}
+
+/* =========================================
+   COMMON LAYOUT & HEADINGS
+========================================= */
+.page-container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 24px 44px;
+}
+
+.grid-two-col {
+  display: grid;
+  grid-template-columns: 1.85fr 1fr;
+  gap: 24px;
+  align-items: start;
+  margin-bottom: 24px;
+}
+
+.box-white {
+  background-color: var(--bg-white);
+  padding: 28px 34px;
+}
+
+.sec-title {
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0.24em;
+  color: #666666;
+  text-transform: uppercase;
+}
+
+/* 右カラム共通：上部が白見出し、下部が黒ボックス */
+.split-card {
+  width: 100%;
+}
+
+.split-card-head {
+  background-color: var(--bg-white);
+  padding: 22px 26px;
+}
+
+.split-card-body {
+  background-color: var(--bg-dark);
+  color: #ffffff;
+  padding: 26px 26px 30px;
+}
+
+.condensed-list {
+  list-style: none;
+  font-family: "Open Sans Condensed", sans-serif;
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 1.55;
+  letter-spacing: 0.02em;
+  color: #f2f2f2;
+}
+
+/* =========================================
+   1. NEWS
+========================================= */
+.news-box .sec-title {
+  margin-bottom: 24px;
+}
+
+.news-quote {
+  font-family: "Open Sans Condensed", sans-serif;
+  font-size: 32px;
+  font-weight: 300;
+  line-height: 1.32;
+  color: #666666;
+  padding-left: 8px;
+}
+
+.news-quote cite {
+  display: inline-block;
+  font-style: normal;
+  font-size: 17px;
+  color: #777777;
+  margin-left: 28px;
+}
+
+/* =========================================
+   2. MUSIC PLAYER
+========================================= */
+.music-section {
+  margin-bottom: 24px;
+  padding-bottom: 22px;
+}
+
+.music-section .sec-title {
+  margin-bottom: 24px;
+}
+
+.music-main-row {
+  display: grid;
+  grid-template-columns: 164px 1fr 150px;
+  gap: 26px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.album-cover {
+  position: relative;
+  width: 164px;
+  height: 164px;
+  background-color: #1a1a1a;
+  overflow: hidden;
+}
+
+.album-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(120%);
+  opacity: 0.72;
+}
+
+.album-cover-text {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  text-align: center;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.8);
+}
+
+.album-cover-text .mini-tri {
+  font-size: 12px;
+  margin-bottom: 4px;
+}
+
+.album-cover-text strong {
+  font-size: 11px;
+  letter-spacing: 0.14em;
+}
+
+.album-cover-text small {
+  font-size: 8px;
+  letter-spacing: 0.18em;
+  margin-top: 2px;
+}
+
+.music-play-info {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.circle-play-btn {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  border: 1.5px solid #444444;
+  background-color: #ffffff;
+  color: #222222;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.circle-play-btn:hover {
+  background-color: #222222;
+  color: #ffffff;
+}
+
+.song-album {
+  font-size: 13px;
+  color: #666666;
+  margin-bottom: 4px;
+}
+
+.song-title {
+  font-size: 16px;
+  color: #444444;
+  margin-bottom: 2px;
+}
+
+.song-artist {
+  font-size: 13px;
+  color: #666666;
+}
+
+.music-purchase {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.price-btn {
+  width: 100%;
+  background-color: #ffffff;
+  border: 1px solid #d4d4d4;
+  color: #666666;
+  padding: 10px 14px;
+  font-size: 13px;
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.price-btn:hover {
+  border-color: #333333;
+  color: #222222;
+}
+
+.audio-bar-row {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding-left: 190px;
+}
+
+.ctrl-icon {
+  background: none;
+  border: none;
+  color: #222222;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.scrubber-wrap {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.scrubber-track {
+  position: relative;
+  flex: 1;
+  height: 5px;
+  background-color: #d8d8d8;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.scrubber-fill {
+  height: 100%;
+  width: 0%;
+  background-color: #444444;
+  border-radius: 3px;
+}
+
+.scrubber-knob {
+  position: absolute;
+  top: 50%;
+  left: 0%;
+  width: 13px;
+  height: 13px;
+  background-color: #222222;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.time-text {
+  font-size: 12px;
+  color: #666666;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* =========================================
+   3. PHOTOS & WE ARE
+========================================= */
+.inline-header {
+  display: flex;
+  align-items: baseline;
+  gap: 18px;
+  padding: 12px 0 18px;
+}
+
+.underlined-link {
+  font-size: 13px;
+  color: #666666;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.underlined-link:hover {
+  color: #222222;
+}
+
+.photo-slider {
+  position: relative;
+  width: 100%;
+  height: 365px;
+  background-color: #111111;
+  overflow: hidden;
+}
+
+.photo-slider img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(110%);
+  display: block;
+}
+
+.slider-next-btn {
+  position: absolute;
+  right: 16px;
+  bottom: 24px;
+  background: transparent;
+  border: none;
+  padding: 6px;
+  opacity: 0.9;
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+.slider-next-btn:hover {
+  opacity: 1;
+  transform: translateX(2px);
+}
+
+.member-list {
+  margin-bottom: 22px;
+}
+
+.bio-heading {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.bio-paragraph {
+  font-size: 13px;
+  line-height: 1.65;
+  color: #e6e6e6;
+}
+
+/* =========================================
+   4. VIDEO & DOWNLOADS
+========================================= */
+.video-thumb {
+  position: relative;
+  width: 100%;
+  height: 315px;
+  background-color: #1a1a1a;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.video-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(115%) brightness(75%);
+  display: block;
+}
+
+.video-overlay-center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+}
+
+.video-name {
+  font-size: 30px;
+  font-weight: 400;
+  margin-bottom: 18px;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+.video-play-ring {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+  background-color: rgba(0, 0, 0, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.video-thumb:hover .video-play-ring {
+  transform: scale(1.06);
+  background-color: rgba(0, 0, 0, 0.65);
+}
+
+.download-btn-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.btn-outline-gray {
+  display: block;
+  width: 100%;
+  border: 1.5px solid #555555;
+  color: #555555;
+  background-color: transparent;
+  padding: 14px 16px;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-align: center;
+  text-transform: uppercase;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.btn-outline-gray:hover {
+  background-color: #333333;
+  border-color: #333333;
+  color: #ffffff;
+}
+
+/* =========================================
+   5. TOUR DATES (CALENDAR)
+========================================= */
+.tour-section {
+  background-color: var(--bg-white);
+  margin-bottom: 24px;
+}
+
+.tour-top-bar {
+  padding: 18px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13.5px;
+}
+
+.tour-tabs {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tour-tab {
+  background: none;
+  border: none;
+  font-size: 13.5px;
+  color: #999999;
+}
+
+.tour-tab.active {
+  color: #444444;
+  font-weight: 600;
+}
+
+.tour-tabs .slash {
+  color: #cccccc;
+}
+
+.tour-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #555555;
+  font-size: 13px;
+}
+
+.tour-row {
+  background-color: #262626;
+  color: #ffffff;
+  padding: 26px 28px;
+  display: grid;
+  grid-template-columns: 115px 150px 1fr 195px;
+  align-items: center;
+  gap: 16px;
+  border-bottom: 1px solid #3c3c3c;
+}
+
+.tour-row:last-child {
+  border-bottom: none;
+}
+
+.tour-date strong {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.tour-date span {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.tour-venue {
+  font-size: 14.5px;
+  font-weight: 600;
+}
+
+.tour-city {
+  font-size: 14.5px;
+  color: #eeeeee;
+}
+
+.btn-notify {
+  width: 100%;
+  background: transparent;
+  border: 1px solid #b5b5b5;
+  color: #ffffff;
+  padding: 11px 16px;
+  font-size: 13px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.btn-notify:hover {
+  background-color: #ffffff;
+  color: #222222;
+}
+
+/* =========================================
+   6. REPRESENTATION & DOWNLOAD RIDERS
+========================================= */
+.rep-box .sec-title {
+  margin-bottom: 26px;
+}
+
+.rep-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px 36px;
+}
+
+.rep-block h3 {
+  font-size: 15px;
+  font-weight: 400;
+  color: #444444;
+  margin-bottom: 6px;
+}
+
+.rep-block p {
+  font-family: "Open Sans Condensed", sans-serif;
+  font-size: 17px;
+  font-weight: 300;
+  line-height: 1.5;
+  color: #666666;
+}
+
+.rider-btn-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.btn-outline-white {
+  display: block;
+  width: 100%;
+  border: 1px solid #d4d4d4;
+  color: #ffffff;
+  background-color: transparent;
+  padding: 13px 16px;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-align: center;
+  text-transform: uppercase;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.btn-outline-white:hover {
+  background-color: #ffffff;
+  color: #222222;
+}
+
+/* =========================================
+   7. MAILING LIST & LINKS
+========================================= */
+.mailing-box .sec-title {
+  margin-bottom: 24px;
+}
+
+.field-label {
+  display: block;
+  font-size: 13px;
+  color: #666666;
+  margin-bottom: 8px;
+}
+
+.field-input {
+  width: 100%;
+  height: 40px;
+  border: 1px solid #666666;
+  padding: 0 12px;
+  font-size: 14px;
+  margin-bottom: 14px;
+}
+
+.field-check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: #666666;
+  margin-bottom: 18px;
+}
+
+.field-check input {
+  width: 18px;
+  height: 18px;
+  accent-color: #262626;
+}
+
+.btn-submit-dark {
+  width: 100%;
+  background-color: #262626;
+  color: #ffffff;
+  border: none;
+  padding: 12px 16px;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+.btn-submit-dark:hover {
+  background-color: #000000;
+}
+
+.submit-message {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #333333;
+  min-height: 18px;
+}
+
+.links-menu a:hover {
+  text-decoration: underline;
+  opacity: 0.8;
+}
+
+/* =========================================
+   BACK TO TOP & FOOTER
+========================================= */
+.back-top-area {
+  margin-top: 10px;
+}
+
+.btn-back-top {
+  background-color: #262626;
+  color: #ffffff;
+  border: none;
+  padding: 12px 32px;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.btn-back-top:hover {
+  background-color: #000000;
+}
+
+.site-footer {
+  background-color: var(--bg-white);
+  text-align: center;
+  padding: 46px 24px;
+  font-size: 13px;
+  color: #666666;
+}
+
+.site-footer strong {
+  color: #444444;
+  font-weight: 700;
+}
+
+.site-footer a {
+  text-decoration: underline;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+@media (max-width: 860px) {
+  .header-bar {
+    height: auto;
+    padding: 14px 0;
+  }
+
+  .header-bar-inner {
+    padding-left: 24px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .brand-logo {
+    position: static;
+    width: 72px;
+    height: 72px;
+  }
+
+  .main-nav {
+    gap: 36px;
+  }
+
+  .grid-two-col {
+    grid-template-columns: 1fr;
+  }
+
+  .music-main-row {
+    grid-template-columns: 1fr;
+  }
+
+  .audio-bar-row {
+    padding-left: 0;
+  }
+
+  .tour-row {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .rep-columns {
+    grid-template-columns: 1fr;
+  }
+}
