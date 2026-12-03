@@ -543,31 +543,6 @@ button {
   background-color: rgba(0, 0, 0, 0.65);
 }
 
-.download-btn-stack {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
-
-.btn-outline-gray {
-  display: block;
-  width: 100%;
-  border: 1.5px solid #555555;
-  color: #555555;
-  background-color: transparent;
-  padding: 14px 16px;
-  font-size: 12px;
-  letter-spacing: 0.14em;
-  text-align: center;
-  text-transform: uppercase;
-  transition: background-color 0.2s, color 0.2s;
-}
-
-.btn-outline-gray:hover {
-  background-color: #333333;
-  border-color: #333333;
-  color: #ffffff;
-}
 #video {
   align-items: stretch;
 }
@@ -651,24 +626,12 @@ button {
   font-weight: 600;
 }
 
-.tour-tabs .slash {
-  color: #cccccc;
-}
-
-.tour-actions {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  color: #555555;
-  font-size: 13px;
-}
-
 .tour-row {
   background-color: #262626;
   color: #ffffff;
   padding: 26px 28px;
   display: grid;
-  grid-template-columns: 115px 150px 1fr 195px;
+  grid-template-columns: 115px 180px 1fr;
   align-items: center;
   gap: 16px;
   border-bottom: 1px solid #3c3c3c;
@@ -697,21 +660,6 @@ button {
 .tour-city {
   font-size: 14.5px;
   color: #eeeeee;
-}
-
-.btn-notify {
-  width: 100%;
-  background: transparent;
-  border: 1px solid #b5b5b5;
-  color: #ffffff;
-  padding: 11px 16px;
-  font-size: 13px;
-  transition: background-color 0.2s, color 0.2s;
-}
-
-.btn-notify:hover {
-  background-color: #ffffff;
-  color: #222222;
 }
 
 /* =========================================
@@ -777,11 +725,9 @@ button {
   }
 }
 
-
 /* =========================================
    7. LINKS
 ========================================= */
-
 .links-menu a:hover {
   text-decoration: underline;
   opacity: 0.8;
@@ -816,12 +762,10 @@ button {
   color: #666666;
 }
 
-
 .site-footer strong {
   color: #444444;
   font-weight: 700;
 }
-
 
 .site-footer a {
   text-decoration: underline;
@@ -868,9 +812,5 @@ button {
   .tour-row {
     grid-template-columns: 1fr;
     gap: 8px;
-  }
-
-  .rep-columns {
-    grid-template-columns: 1fr;
   }
 }
