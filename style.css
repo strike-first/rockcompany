@@ -729,10 +729,22 @@ button {
 /* =========================================
    7. LINKS
 ========================================= */
-.links-menu a:hover {
-  text-decoration: underline;
-  opacity: 0.8;
+.links-menu {
+  font-size: 15px;
+  line-height: 1.9;
 }
+
+.links-menu a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+  opacity: 0.92;
+}
+
+.links-menu a:hover {
+  opacity: 1;
+}
+
 
 /* =========================================
    BACK TO TOP & FOOTER
