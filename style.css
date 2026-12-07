@@ -421,7 +421,7 @@ button {
 }
 
 /* =========================================
-   3. PHOTOS & WE ARE
+   3. PHOTOS & WE ARE（会社概要）
 ========================================= */
 .inline-header {
   display: flex;
@@ -474,6 +474,7 @@ button {
 }
 
 .company-name {
+  list-style: none;
   margin-bottom: 20px;
 }
 
