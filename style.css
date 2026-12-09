@@ -103,12 +103,6 @@ button {
 }
 
 
-/* 黒いバーの中の文字エリア */
-.header-bar-inner {
-  padding-left: 260px; /* ロゴ（left: 24px + width: 220px = 244px）＋ 少しの余白 */
-}
-
-
 .brand-title {
   font-family: "Open Sans Condensed", sans-serif;
   font-size: 27px;
@@ -796,6 +790,21 @@ button {
 .site-footer a {
   text-decoration: underline;
 }
+
+.footer-logo {
+  display: inline-flex;
+  align-items: center;
+}
+
+.footer-logo img {
+  height: 36px;       /* 大きさに合わせて調整（例: 28px〜48px） */
+  width: auto;        /* 縦横比をキープ */
+  max-width: 180px;   /* 横幅の上限 */
+  object-fit: contain;
+  display: block;
+}
+
+
 
 /* =========================================
    RESPONSIVE
