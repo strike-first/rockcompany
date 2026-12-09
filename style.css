@@ -244,6 +244,16 @@ button {
   margin-left: 28px;
 }
 
+.split-card .card-link {
+  text-decoration: underline;
+  text-underline-offset: 4px; /* 文字と下線の間隔 */
+}
+
+.split-card .card-link:hover {
+  opacity: 0.7;
+}
+
+
 /* =========================================
    2. MUSIC PLAYER
 ========================================= */
