@@ -105,6 +105,12 @@ button {
   display: block;
 }
 
+/* 黒いバーの中の文字エリア */
+.header-bar-inner {
+  padding-left: 260px; /* ロゴ（left: 24px + width: 220px = 244px）＋ 少しの余白 */
+}
+
+
 .brand-title {
   font-family: "Open Sans Condensed", sans-serif;
   font-size: 27px;
