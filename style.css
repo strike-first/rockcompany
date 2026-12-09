@@ -802,17 +802,20 @@ button {
 }
 
 .footer-logo {
-  display: inline-flex;
+  display: flex;
+  justify-content: center;
   align-items: center;
+  width: 100%;
+  margin: 0 auto 20px; /* 下のテキストとの余白はお好みで調整 */
 }
 
 .footer-logo img {
-  height: 36px;       /* 大きさに合わせて調整（例: 28px〜48px） */
-  width: auto;        /* 縦横比をキープ */
-  max-width: 180px;   /* 横幅の上限 */
-  object-fit: contain;
+  width: 280px;       /* ロゴの大きさ（大きくしたいなら 320px や 360px に増やす） */
+  max-width: 80%;     /* スマホ画面でもはみ出さないようにする保険 */
+  height: auto;       /* 縦横比を崩さない */
   display: block;
 }
+
 
 
 
