@@ -8,7 +8,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   // 2. VIDEO PLAYER
-  const videoBox = document.getElementById("meltingIceBox");
+  const videoBox = document.getElementById("rcmovie");
   if (videoBox) {
     videoBox.addEventListener("click", () => {
       const src = videoBox.dataset.video;
