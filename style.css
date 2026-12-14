@@ -178,7 +178,7 @@ button {
   grid-template-columns: 1.85fr 1fr;
   gap: 24px;
   align-items: start;
-  margin-bottom: 24px;
+  margin-bottom: 40px;
 }
 
 .box-white {
@@ -224,7 +224,7 @@ button {
    1. NEWS
 ========================================= */
 .news-box .sec-title {
-  margin-bottom: 24px;
+  margin-bottom: 40px;
 }
 
 .news-quote {
@@ -257,7 +257,7 @@ button {
    2. MUSIC PLAYER
 ========================================= */
 .music-section {
-  margin-bottom: 24px;
+  margin-bottom: 40px;
   padding-bottom: 22px;
 }
 
