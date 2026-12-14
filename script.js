@@ -7,14 +7,13 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  
+
     // 2. MUSIC PLAYER
   const tracks = [
     {
-      title: "Dark Soul",
-      artist: "Bleach to Black",
-      album: "Dark Soul",
-      src: "audio/dark-soul.mp3" // 実際の曲ファイルパスに変更
+      title: "GERMANY HOUSE",
+      artist: "BAD CHRISTCHAN",
+      src: "audio/ドイツハウス.mp3" // 実際の曲ファイルパスに変更
     }
     // 2曲目以降を追加したい場合はカンマ区切りで増やす
   ];
