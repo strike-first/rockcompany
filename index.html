@@ -102,12 +102,12 @@
 </aside>
     </section>
 
-      <!-- 2. MUSIC -->
+     <!-- 2. MUSIC -->
     <section class="box-white music-section" id="music">
       <h2 class="sec-title">MUSIC</h2>
 
       <div class="music-main-row">
-        <div class="album-cover"></div>
+        <div class="album-cover" aria-hidden="true"></div>
 
         <div class="music-play-info">
           <button class="circle-play-btn" id="playToggleBtn" type="button" aria-label="Play or Pause">
@@ -140,10 +140,49 @@
             iTunes
           </a>
         </div>
-      </div> <!-- ← .music-main-row の閉じタグを追加 -->
+      </div>
 
       <div class="audio-bar-row">
-        ...（ここはそのまま）...
+        <button class="ctrl-icon" id="prevTrackBtn" type="button" aria-label="Previous">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <rect x="4" y="5" width="2.5" height="14" />
+            <polygon points="20,5 8,12 20,19" />
+          </svg>
+        </button>
+        <button class="ctrl-icon" id="nextTrackBtn" type="button" aria-label="Next">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <polygon points="4,5 16,12 4,19" />
+            <rect x="17.5" y="5" width="2.5" height="14" />
+          </svg>
+        </button>
+
+        <div class="scrubber-wrap">
+          <div class="scrubber-track" id="progressBar">
+            <div class="scrubber-fill" id="progressFill"></div>
+            <div class="scrubber-knob" id="progressThumb"></div>
+          </div>
+          <span class="time-text" id="timeDisplay">00:00 / 02:51</span>
+        </div>
+
+        <button class="ctrl-icon" type="button" aria-label="Volume">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02z" />
+          </svg>
+        </button>
+        <button class="ctrl-icon" type="button" aria-label="Playlist" data-alert="1. GERMANY HOUSE - BAD CHRISTCHAN">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M15 6H3v2h12V6zm0 4H3v2h12v-2zM3 16h8v-2H3v2zM17 6v8.18c-.31-.11-.65-.18-1-.18-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3V8h3V6h-5z" />
+          </svg>
+        </button>
+        <button class="ctrl-icon" type="button" aria-label="Share" data-alert="トラックのURLをコピーしました。">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <circle cx="18" cy="5" r="3" />
+            <circle cx="6" cy="12" r="3" />
+            <circle cx="18" cy="19" r="3" />
+            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49" stroke="currentColor" stroke-width="2" />
+            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49" stroke="currentColor" stroke-width="2" />
+          </svg>
+        </button>
       </div>
     </section>
 
