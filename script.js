@@ -7,7 +7,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
- <script>
+  // 2. VIDEO PLAYER
   const videoBox = document.getElementById("meltingIceBox");
   if (videoBox) {
     videoBox.addEventListener("click", () => {
@@ -23,4 +23,4 @@ document.addEventListener("DOMContentLoaded", () => {
       `;
     });
   }
-</script>
+});
