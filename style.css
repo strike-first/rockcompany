@@ -441,6 +441,37 @@ button {
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
+/* 円盤の回転アニメーション */
+@keyframes spinDisc {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.album-cover.is-playing {
+  animation: spinDisc 4s linear infinite; /* 4s にすると少し速めでわかりやすいよ */
+}
+
+/* 回っているのがわかる目印（穴から外側に伸びるライン） */
+.album-cover::before {
+  content: "";
+  position: absolute;
+  top: 14px;
+  left: 50%;
+  width: 2px;
+  height: 44px;
+  background-color: rgba(255, 255, 255, 0.55);
+  transform: translateX(-50%);
+  border-radius: 2px;
+  pointer-events: none;
+}
+.album-cover::after {
+  z-index: 2;
+}
+
 
 
 /* =========================================

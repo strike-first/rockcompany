@@ -33,6 +33,26 @@ document.addEventListener("DOMContentLoaded", () => {
   const albumEl = document.querySelector(".song-album");
   const titleEl = document.querySelector(".song-title");
   const artistEl = document.querySelector(".song-artist");
+  const albumCover = document.querySelector(".album-cover");
+
+audio.addEventListener("play", () => {
+  setPlayIcon(true);
+  if (albumCover) albumCover.classList.add("is-playing");
+});
+
+audio.addEventListener("pause", () => {
+  setPlayIcon(false);
+  if (albumCover) albumCover.classList.remove("is-playing");
+});
+
+audio.addEventListener("ended", () => {
+  setPlayIcon(false);
+  if (albumCover) albumCover.classList.remove("is-playing");
+  audio.currentTime = 0;
+  if (progressFill) progressFill.style.width = "0%";
+  if (progressThumb) progressThumb.style.left = "0%";
+});
+
 
   function formatTime(sec) {
     if (!Number.isFinite(sec)) return "00:00";
