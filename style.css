@@ -278,44 +278,42 @@ button {
   position: relative;
   width: 164px;
   height: 164px;
-  background-color: #1a1a1a;
-  overflow: hidden;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    #222222 0%,
+    #222222 18%,
+    #444444 19%,
+    #111111 21%,
+    #1a1a1a 45%,
+    #2d2d2d 60%,
+    #111111 100%
+  );
+  border: 2px solid #333333;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+  flex-shrink: 0;
 }
 
-.album-cover img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  filter: grayscale(100%) contrast(120%);
-  opacity: 0.72;
-}
-
-.album-cover-text {
+.album-cover::after {
+  content: "";
   position: absolute;
-  inset: 0;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  color: #ffffff;
-  text-align: center;
-  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.8);
+  top: 50%;
+  left: 50%;
+  width: 34px;
+  height: 34px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background-color: #ffffff;
+  border: 3px solid #666666;
 }
 
-.album-cover-text .mini-tri {
-  font-size: 12px;
-  margin-bottom: 4px;
+@keyframes spinDisc {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
 }
 
-.album-cover-text strong {
-  font-size: 11px;
-  letter-spacing: 0.14em;
-}
-
-.album-cover-text small {
-  font-size: 8px;
-  letter-spacing: 0.18em;
-  margin-top: 2px;
+.album-cover.is-playing {
+  animation: spinDisc 6s linear infinite;
 }
 
 .music-play-info {
@@ -335,6 +333,7 @@ button {
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
+  cursor: pointer;
   transition: background-color 0.2s, color 0.2s;
 }
 
@@ -373,6 +372,11 @@ button {
   color: #666666;
   padding: 10px 14px;
   font-size: 13px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-sizing: border-box;
   transition: border-color 0.2s, color 0.2s;
 }
 
@@ -395,6 +399,7 @@ button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  cursor: pointer;
 }
 
 .scrubber-wrap {
@@ -437,6 +442,7 @@ button {
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
+
 
 /* =========================================
    3. PHOTOS & WE ARE（会社概要）
