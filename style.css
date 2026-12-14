@@ -520,7 +520,7 @@ button {
   cursor: pointer;
 }
 
-.video-thumb img {
+.video-poster-frame {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -528,39 +528,28 @@ button {
   display: block;
 }
 
-.video-overlay-center {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  color: #ffffff;
-}
-
-.video-name {
-  font-size: 30px;
-  font-weight: 400;
-  margin-bottom: 18px;
-  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
-}
-
 .video-play-ring {
-  width: 54px;
-  height: 54px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 60px;
+  height: 60px;
   border-radius: 50%;
   border: 2px solid #ffffff;
-  background-color: rgba(0, 0, 0, 0.35);
+  background-color: rgba(0, 0, 0, 0.45);
   display: flex;
   align-items: center;
   justify-content: center;
   transition: transform 0.2s, background-color 0.2s;
+  pointer-events: none; /* クリックを親の #rcmovie に通す */
 }
 
 .video-thumb:hover .video-play-ring {
-  transform: scale(1.06);
-  background-color: rgba(0, 0, 0, 0.65);
+  transform: translate(-50%, -50%) scale(1.06);
+  background-color: rgba(0, 0, 0, 0.7);
 }
+
 
 #video {
   align-items: stretch;
