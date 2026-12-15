@@ -49,6 +49,11 @@ button {
   overflow: hidden;
   background-color: #1c1c1c;
 }
+@media (max-width: 860px) {
+  .hero-banner {
+    height: 180px;
+  }
+}
 
 .hero-bg-img {
   width: 100%;
@@ -102,6 +107,14 @@ button {
   object-fit: contain;
   display: block;
 }
+@media (max-width: 860px) {
+  .brand-logo {
+    left: 16px;
+    bottom: -24px;
+    width: 84px;
+    height: 84px;
+  }
+}
 
 .brand-title {
   font-family: "Open Sans Condensed", sans-serif;
@@ -121,16 +134,13 @@ button {
 .social-icons {
   display: flex;
   align-items: center;
-  gap: 13px;
+  gap: 18px; 
 }
 
-.social-icons a {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  color: #ffffff;
-  opacity: 0.92;
-  transition: opacity 0.2s;
+.social-icons a svg {
+  width: 36px; 
+  height: 36px;
+  display: block;
 }
 
 .social-icons a:hover {
