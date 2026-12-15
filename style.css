@@ -138,8 +138,8 @@ button {
 }
 
 .social-icons a svg {
-  width: 36px; 
-  height: 36px;
+  width: 28px; 
+  height: 28px;
   display: block;
 }
 
@@ -894,7 +894,7 @@ button {
 }
 
 .footer-logo img {
-  width: 280px;
+  width: 320px;
   max-width: 80%;
   height: auto;
   display: block;
