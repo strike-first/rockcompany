@@ -779,6 +779,7 @@ button {
 .links-menu a:hover {
   opacity: 1;
 }
+
 .links-split-wrap {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -791,11 +792,19 @@ button {
   min-width: 0;
 }
 
+.links-col-right {
+  position: relative;
+  overflow: hidden;
+  min-height: 180px;
+}
+
 .links-side-img {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
-  min-height: 220px;
   object-fit: cover;
+  object-position: center bottom;
   display: block;
 }
 
@@ -805,12 +814,27 @@ button {
     gap: 16px;
   }
 
-  .links-side-img {
+  .links-col-right {
+    order: -1;
+    position: static;
     height: auto;
     min-height: 0;
     aspect-ratio: 16 / 9;
   }
+
+  .links-col-left {
+    order: 0;
+  }
+
+  .links-side-img {
+    position: static;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center bottom;
+  }
 }
+
 
 
 /* =========================================
