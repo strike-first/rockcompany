@@ -465,20 +465,44 @@
     </div>
 
  
-<div class="video-thumb" id="rcmovie">
+<div class="video-thumb" id="rcmovie" style="position: relative;">
   <video
+    id="brandMovieVideo"
     src="movie/rockcompanymovie.mp4"
     controls
     playsinline
     preload="metadata"
     style="width: 100%; height: 100%; object-fit: cover; display: block;"
   ></video>
+
+  <button
+    type="button"
+    id="brandMoviePlayBtn"
+    aria-label="動画を再生"
+    style="
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      border: 2px solid #ffffff;
+      background: rgba(0, 0, 0, 0.55);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      z-index: 2;
+    "
+  >
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+      <polygon points="8,5 20,12 8,19" />
+    </svg>
+  </button>
 </div>
 
-
-</div>
-
-</div>
 
  
 

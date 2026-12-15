@@ -136,3 +136,21 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 });
+
+  // BRAND MOVIE PLAY BUTTON
+  const brandMovieVideo = document.getElementById("brandMovieVideo");
+  const brandMoviePlayBtn = document.getElementById("brandMoviePlayBtn");
+
+  if (brandMovieVideo && brandMoviePlayBtn) {
+    brandMoviePlayBtn.addEventListener("click", () => {
+      brandMoviePlayBtn.style.display = "none";
+      brandMovieVideo.play().catch((err) => {
+        console.error("動画再生エラー:", err);
+        brandMoviePlayBtn.style.display = "flex";
+      });
+    });
+
+    brandMovieVideo.addEventListener("play", () => {
+      brandMoviePlayBtn.style.display = "none";
+    });
+  }
