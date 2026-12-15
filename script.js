@@ -152,20 +152,30 @@ audio.addEventListener("ended", () => {
   }
 
 
-  // 3. VIDEO PLAYER
+    // 3. VIDEO PLAYER
   const videoBox = document.getElementById("rcmovie");
   if (videoBox) {
+    let isStarted = false;
+
     videoBox.addEventListener("click", () => {
       const src = videoBox.dataset.video;
-      videoBox.innerHTML = `
-        <video
-          src="${src}"
-          controls
-          autoplay
-          playsinline
-          style="width: 100%; height: 100%; object-fit: cover; display: block;"
-        ></video>
-      `;
+      if (!src) return;
+
+      if (!isStarted) {
+        isStarted = true;
+        videoBox.innerHTML = `
+          <video
+            id="rcActiveVideo"
+            src="${src}"
+            controls
+            playsinline
+            style="width: 100%; height: 100%; object-fit: cover; display: block;"
+          ></video>
+        `;
+        const vid = document.getElementById("rcActiveVideo");
+        if (vid) {
+          vid.play().catch((err) => console.error("動画再生エラー:", err));
+        }
+      }
     });
   }
-});
