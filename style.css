@@ -193,6 +193,12 @@ button {
   text-transform: uppercase;
 }
 
+.sec-sub {
+  font-size: 12px;
+  letter-spacing: 0.05em;
+  color: #888888;
+}
+
 /* 右カラム共通：上部が白見出し、下部が黒ボックス */
 .split-card {
   width: 100%;
@@ -226,6 +232,20 @@ button {
   margin-bottom: 24px;
 }
 
+.news-box cite {
+  display: block;
+  font-style: normal;
+  font-size: 12px;
+  color: #888888;
+  margin-top: 12px;
+  margin-bottom: 4px;
+  padding-left: 8px;
+}
+
+.news-box cite:first-of-type {
+  margin-top: 0;
+}
+
 .news-quote {
   font-family: "Open Sans Condensed", sans-serif;
   font-size: 16px;
@@ -235,20 +255,12 @@ button {
   padding-left: 8px;
 }
 
-.news-quote cite {
-  display: inline-block;
-  font-style: normal;
-  font-size: 17px;
-  color: #777777;
-  margin-left: 28px;
-}
-
 .news-cta-quote {
   margin-top: 8px;
 }
 
 .news-quote .line-link {
-  color: #57645d; /* 「公式LINE」*/
+  color: #57645d;
   font-weight: 600;
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -257,7 +269,6 @@ button {
 .news-quote .line-link:hover {
   opacity: 0.75;
 }
-
 
 .split-card .card-link {
   text-decoration: underline;
@@ -308,7 +319,6 @@ button {
   overflow: hidden;
 }
 
-/* レコード表面の斜めの光沢 */
 .album-cover::before {
   content: "";
   position: absolute;
@@ -324,7 +334,6 @@ button {
   z-index: 1;
 }
 
-/* 真ん中の穴 */
 .album-cover::after {
   content: "";
   position: absolute;
@@ -476,7 +485,7 @@ button {
 }
 
 /* =========================================
-   3. PHOTOS & WE ARE（会社概要）
+   3. PHOTOS & COMPANY
 ========================================= */
 .inline-header {
   display: flex;
@@ -830,7 +839,7 @@ button {
   justify-content: center;
   align-items: center;
   width: 100%;
-  margin: 0 auto 20px;
+  margin: 0 auto 32px;
 }
 
 .footer-logo img {
@@ -841,21 +850,21 @@ button {
 }
 
 /* =========================================
-   RESPONSIVE
+   RESPONSIVE (MOBILE)
 ========================================= */
-@media (max-width: 860px)@media (max-width: 860px) {
+@media (max-width: 860px) {
   .hero-banner {
-    height: 220px; 
+    height: 200px;
   }
 
   .header-bar {
     height: auto;
-    padding: 8px 0; 
+    padding: 8px 0;
   }
 
   .header-bar-inner {
     padding: 0 16px;
-    flex-direction: row; 
+    flex-direction: row;
     align-items: center;
     justify-content: space-between;
     gap: 8px;
@@ -863,44 +872,111 @@ button {
 
   .brand-logo {
     position: static;
-    width: 48px;
-    height: 48px;
+    width: 44px;
+    height: 44px;
     flex-shrink: 0;
   }
 
   .brand-title {
-    font-size: 18px; 
+    font-size: 17px;
     letter-spacing: 0.1em;
   }
 
   .social-icons {
-    gap: 8px;
+    gap: 10px;
+    flex-shrink: 0;
   }
 
   .main-nav {
-    padding: 12px 16px 14px; /* 28px 24px 36px → 12px 16px 14px */
-    gap: 16px; /* 36px → 16px */
+    padding: 12px 16px 16px;
+    gap: 24px;
     flex-wrap: wrap;
   }
 
   .main-nav a {
-    font-size: 12px;
+    font-size: 13px;
+  }
+
+  .page-container {
+    padding: 0 16px 36px;
   }
 
   .grid-two-col {
     grid-template-columns: 1fr;
+    gap: 24px;
+    margin-bottom: 36px;
+  }
+
+  .music-section,
+  .tour-section,
+  .grid-single-col {
+    margin-bottom: 36px;
+  }
+
+  .box-white,
+  .rep-box-expanded {
+    padding: 22px 20px;
+  }
+
+  .split-card-head,
+  .split-card-body {
+    padding: 20px;
+  }
+
+  .photo-slider {
+    height: 240px;
+  }
+
+  .video-thumb {
+    height: 220px;
   }
 
   .music-main-row {
     grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+    gap: 18px;
+  }
+
+  .album-cover {
+    width: 140px;
+    height: 140px;
+  }
+
+  .album-cover::after {
+    width: 28px;
+    height: 28px;
+  }
+
+  .music-play-info {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .music-purchase {
+    width: 100%;
+    max-width: 260px;
   }
 
   .audio-bar-row {
     padding-left: 0;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .scrubber-wrap {
+    flex-basis: 100%;
+    order: -1;
   }
 
   .tour-row {
     grid-template-columns: 1fr;
-    gap: 8px;
+    gap: 6px;
+    padding: 18px 20px;
+  }
+
+  .back-top-area {
+    text-align: center;
   }
 }
