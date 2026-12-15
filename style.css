@@ -243,6 +243,22 @@ button {
   margin-left: 28px;
 }
 
+.news-cta-quote {
+  margin-top: 8px;
+}
+
+.news-quote .line-link {
+  color: #57645d; /* 「公式LINE」*/
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.news-quote .line-link:hover {
+  opacity: 0.75;
+}
+
+
 .split-card .card-link {
   text-decoration: underline;
   text-underline-offset: 4px;
