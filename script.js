@@ -7,15 +7,13 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-
-    // 2. MUSIC PLAYER
+  // 2. MUSIC PLAYER
   const tracks = [
     {
       title: "GERMANY HOUSE",
       artist: "BAD CHRISTCHAN",
-      src: "audio/ドイツハウス.mp3" // 実際の曲ファイルパスに変更
+      src: "audio/ドイツハウス.mp3"
     }
-    // 2曲目以降を追加したい場合はカンマ区切りで増やす
   ];
 
   let currentIndex = 0;
@@ -30,29 +28,9 @@ document.addEventListener("DOMContentLoaded", () => {
   const progressThumb = document.getElementById("progressThumb");
   const timeDisplay = document.getElementById("timeDisplay");
 
-  const albumEl = document.querySelector(".song-album");
   const titleEl = document.querySelector(".song-title");
   const artistEl = document.querySelector(".song-artist");
   const albumCover = document.querySelector(".album-cover");
-
-audio.addEventListener("play", () => {
-  setPlayIcon(true);
-  if (albumCover) albumCover.classList.add("is-playing");
-});
-
-audio.addEventListener("pause", () => {
-  setPlayIcon(false);
-  if (albumCover) albumCover.classList.remove("is-playing");
-});
-
-audio.addEventListener("ended", () => {
-  setPlayIcon(false);
-  if (albumCover) albumCover.classList.remove("is-playing");
-  audio.currentTime = 0;
-  if (progressFill) progressFill.style.width = "0%";
-  if (progressThumb) progressThumb.style.left = "0%";
-});
-
 
   function formatTime(sec) {
     if (!Number.isFinite(sec)) return "00:00";
@@ -77,7 +55,6 @@ audio.addEventListener("ended", () => {
     currentIndex = (index + tracks.length) % tracks.length;
     const track = tracks[currentIndex];
     audio.src = track.src;
-    if (albumEl) albumEl.textContent = track.album;
     if (titleEl) titleEl.textContent = track.title;
     if (artistEl) artistEl.textContent = track.artist;
     if (progressFill) progressFill.style.width = "0%";
@@ -118,14 +95,22 @@ audio.addEventListener("ended", () => {
     });
   }
 
-  audio.addEventListener("play", () => setPlayIcon(true));
-  audio.addEventListener("pause", () => setPlayIcon(false));
+  audio.addEventListener("play", () => {
+    setPlayIcon(true);
+    if (albumCover) albumCover.classList.add("is-playing");
+  });
+
+  audio.addEventListener("pause", () => {
+    setPlayIcon(false);
+    if (albumCover) albumCover.classList.remove("is-playing");
+  });
 
   audio.addEventListener("ended", () => {
     if (tracks.length > 1) {
       loadTrack(currentIndex + 1, true);
     } else {
       setPlayIcon(false);
+      if (albumCover) albumCover.classList.remove("is-playing");
       audio.currentTime = 0;
       if (progressFill) progressFill.style.width = "0%";
       if (progressThumb) progressThumb.style.left = "0%";
@@ -150,32 +135,4 @@ audio.addEventListener("ended", () => {
       audio.currentTime = ratio * audio.duration;
     });
   }
-
-
-    // 3. VIDEO PLAYER
-  const videoBox = document.getElementById("rcmovie");
-  if (videoBox) {
-    let isStarted = false;
-
-    videoBox.addEventListener("click", () => {
-      const src = videoBox.dataset.video;
-      if (!src) return;
-
-      if (!isStarted) {
-        isStarted = true;
-        videoBox.innerHTML = `
-          <video
-            id="rcActiveVideo"
-            src="${src}"
-            controls
-            playsinline
-            style="width: 100%; height: 100%; object-fit: cover; display: block;"
-          ></video>
-        `;
-        const vid = document.getElementById("rcActiveVideo");
-        if (vid) {
-          vid.play().catch((err) => console.error("動画再生エラー:", err));
-        }
-      }
-    });
-  }
+});
