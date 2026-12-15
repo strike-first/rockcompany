@@ -575,6 +575,15 @@ button {
   align-items: stretch;
 }
 
+@media (max-width: 860px) {
+  .video-thumb {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+}
+
+
 .line-aside {
   display: flex;
   flex-direction: column;
@@ -867,3 +876,4 @@ button {
     gap: 8px;
   }
 }
+
