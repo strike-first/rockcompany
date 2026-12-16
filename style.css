@@ -110,7 +110,7 @@ button {
 @media (max-width: 860px) {
   .brand-logo {
     left: 16px;
-    bottom: -10px;
+    bottom: 10px;
     width: 84px;
     height: 84px;
   }
