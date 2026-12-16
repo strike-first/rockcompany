@@ -141,7 +141,7 @@ button {
 
 @media (max-width: 860px) {
   .header-bar {
-    height: 80px;
+    height: 100px;
     padding: 0;
   }
 
