@@ -152,7 +152,7 @@ button {
 
   .social-icons {
     width: 100%;
-    margin-left: -96px; /* 2行目を左余白16px付近に揃える場合 */
+    margin-left: 0px;
     justify-content: flex-start;
   }
 }
@@ -278,7 +278,19 @@ button {
   font-size: 17px;
   color: #777777;
   margin-left: 28px;
+
 }
+
+.news-quote .line-link {
+  color: #8fb9a1; /* 好きな色に変更してね（例：#111111 や #06c755） */
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.news-quote .line-link:hover {
+  opacity: 0.7;
+}
+
 
 .split-card .card-link {
   text-decoration: underline;
@@ -288,6 +300,7 @@ button {
 .split-card .card-link:hover {
   opacity: 0.7;
 }
+
 
 /* =========================================
    2. MUSIC PLAYER
