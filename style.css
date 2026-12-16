@@ -72,7 +72,7 @@ button {
 .header-bar {
   background-color: var(--bg-dark);
   color: var(--text-light);
-  height: 58px;
+  height: 65px;
 }
 
 .header-bar-inner {
@@ -200,6 +200,13 @@ button {
   gap: 104px;
 }
 
+@media (min-width: 861px) {
+  .main-nav {
+    padding-bottom: 48px;
+    gap: 120px;
+  }
+}
+
 .main-nav a {
   font-size: 16px;
   color: #888888;
@@ -231,6 +238,13 @@ button {
   gap: 24px;
   align-items: start;
   margin-bottom: 48px;
+}
+
+@media (min-width: 861px) {
+  .grid-two-col {
+    gap: 36px;
+    margin-bottom: 68px;
+  }
 }
 
 .box-white {
@@ -294,11 +308,10 @@ button {
   font-size: 17px;
   color: #777777;
   margin-left: 28px;
-
 }
 
 .news-quote .line-link {
-  color: #4a5e53; /* 好きな色に変更してね（例：#111111 や #06c755） */
+  color: #4a5e53;
   text-decoration: underline;
   text-underline-offset: 3px;
 }
@@ -306,7 +319,6 @@ button {
 .news-quote .line-link:hover {
   opacity: 0.7;
 }
-
 
 .split-card .card-link {
   text-decoration: underline;
@@ -317,13 +329,18 @@ button {
   opacity: 0.7;
 }
 
-
 /* =========================================
    2. MUSIC PLAYER
 ========================================= */
 .music-section {
   margin-bottom: 48px;
   padding-bottom: 22px;
+}
+
+@media (min-width: 861px) {
+  .music-section {
+    margin-bottom: 68px;
+  }
 }
 
 .music-section .sec-title {
@@ -336,6 +353,13 @@ button {
   gap: 26px;
   align-items: center;
   margin-bottom: 20px;
+}
+
+@media (min-width: 861px) {
+  .music-main-row {
+    gap: 36px;
+    margin-bottom: 26px;
+  }
 }
 
 .album-cover {
@@ -649,7 +673,6 @@ button {
   }
 }
 
-
 .line-aside {
   display: flex;
   flex-direction: column;
@@ -701,6 +724,12 @@ button {
 .tour-section {
   background-color: var(--bg-white);
   margin-bottom: 48px;
+}
+
+@media (min-width: 861px) {
+  .tour-section {
+    margin-bottom: 68px;
+  }
 }
 
 .tour-top-bar {
@@ -772,6 +801,12 @@ button {
   margin-bottom: 48px;
 }
 
+@media (min-width: 861px) {
+  .grid-single-col {
+    margin-bottom: 68px;
+  }
+}
+
 .rep-box-expanded {
   width: 100%;
   padding: 32px 34px;
@@ -788,6 +823,12 @@ button {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 20px 48px;
+}
+
+@media (min-width: 861px) {
+  .rep-box-expanded .rep-columns {
+    gap: 28px 56px;
+  }
 }
 
 .rep-box-expanded .rep-block {
@@ -853,6 +894,12 @@ button {
   align-items: stretch;
 }
 
+@media (min-width: 861px) {
+  .links-split-wrap {
+    gap: 36px;
+  }
+}
+
 .links-col-left,
 .links-col-right {
   min-width: 0;
@@ -900,8 +947,6 @@ button {
     object-position: center bottom;
   }
 }
-
-
 
 /* =========================================
    BACK TO TOP & FOOTER
