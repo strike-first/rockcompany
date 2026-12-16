@@ -108,7 +108,7 @@ button {
   display: block;
 }
 
-h1.brand-title {
+.brand-title {
   font-family: "Open Sans Condensed", sans-serif;
   font-size: 30px;
   font-weight: 300;
@@ -118,7 +118,7 @@ h1.brand-title {
   white-space: nowrap;
 }
 
-h1.brand-title span {
+.brand-title span {
   opacity: 0.85;
   margin-left: 4px;
 }
@@ -165,9 +165,9 @@ h1.brand-title span {
     z-index: 20;
   }
 
-  .brand-title {
+  h1.brand-title {
     order: 1;
-    font-size: 36px;
+    font-size: 30px;
     letter-spacing: 0.08em;
     line-height: 1.2;
     margin: 0;
