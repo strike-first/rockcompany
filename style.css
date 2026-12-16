@@ -125,37 +125,49 @@ button {
 
 @media (max-width: 860px) {
   .header-bar {
-    height: auto;
-    padding: 8px 0;
+    height: 64px; 
+    padding: 0;
   }
 
   .header-bar-inner {
-    padding: 0 16px 0 112px; /* ロゴ(left: 16px + width: 84px = 100px)＋余白12px */
+    height: 100%;
+    padding: 0 16px 0 112px; 
+    display: flex;
     flex-wrap: wrap;
     align-items: center;
-    row-gap: 8px;
+    align-content: center;
+    column-gap: 8px;
+    row-gap: 4px;
   }
 
   .brand-logo {
+    position: absolute;
     left: 16px;
-    bottom: 26px;
+    bottom: 18px;
     width: 84px;
     height: 84px;
+    z-index: 20;
   }
 
   .brand-title {
-    font-size: 18px;
-    letter-spacing: 0.1em;
+    order: 1;
+    font-size: 16px;
+    letter-spacing: 0.08em;
+    line-height: 1.2;
+    margin: 0;
     flex: 1 1 auto;
     min-width: 0;
+    white-space: nowrap;
   }
 
   .social-icons {
+    order: 2;
     width: 100%;
-    margin-left: 0px;
+    margin-left: 0;
     justify-content: flex-start;
   }
 }
+
 
 
 .social-icons {
@@ -282,7 +294,7 @@ button {
 }
 
 .news-quote .line-link {
-  color: #8fb9a1; /* 好きな色に変更してね（例：#111111 や #06c755） */
+  color: #4a5e53; /* 好きな色に変更してね（例：#111111 や #06c755） */
   text-decoration: underline;
   text-underline-offset: 3px;
 }
