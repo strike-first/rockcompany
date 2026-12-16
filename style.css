@@ -123,15 +123,31 @@ button {
   margin-left: 4px;
 }
 
+.social-icons {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.social-icons a svg {
+  width: 28px;
+  height: 28px;
+  display: block;
+}
+
+.social-icons a:hover {
+  opacity: 0.65;
+}
+
 @media (max-width: 860px) {
   .header-bar {
-    height: 64px; 
+    height: 64px;
     padding: 0;
   }
 
   .header-bar-inner {
     height: 100%;
-    padding: 0 16px 0 112px; 
+    padding: 0 16px 0 112px;
     display: flex;
     flex-wrap: wrap;
     align-items: center;
@@ -163,27 +179,15 @@ button {
   .social-icons {
     order: 2;
     width: 100%;
+    gap: 14px;
     margin-left: 0;
     justify-content: flex-start;
   }
-}
 
-
-
-.social-icons {
-  display: flex;
-  align-items: center;
-  gap: 18px; 
-}
-
-.social-icons a svg {
-  width: 28px; 
-  height: 28px;
-  display: block;
-}
-
-.social-icons a:hover {
-  opacity: 0.65;
+  .social-icons a svg {
+    width: 20px;
+    height: 20px;
+  }
 }
 
 /* NAVIGATION */
@@ -956,24 +960,6 @@ button {
    RESPONSIVE
 ========================================= */
 @media (max-width: 860px) {
-  .header-bar {
-    height: auto;
-    padding: 14px 0;
-  }
-
-  .header-bar-inner {
-    padding-left: 24px;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 10px;
-  }
-
-  .brand-logo {
-    position: static;
-    width: 72px;
-    height: 72px;
-  }
-
   .main-nav {
     gap: 36px;
   }
@@ -993,15 +979,5 @@ button {
   .tour-row {
     grid-template-columns: 1fr;
     gap: 8px;
-  }
-}
-
-.sp-only {
-  display: none;
-}
-
-@media (max-width: 860px) {
-  .sp-only {
-    display: inline;
   }
 }
