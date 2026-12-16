@@ -175,7 +175,7 @@ button {
     flex: 1 1 auto;
     min-width: 0;
     white-space: nowrap;
-    transform: translateY(-4px);
+    transform: translateY(-10px);
   }
 
   .social-icons {
