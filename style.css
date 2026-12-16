@@ -159,7 +159,7 @@ button {
   .brand-logo {
     position: absolute;
     left: 16px;
-    top: -12px;
+    top: -20px;
     bottom: auto;
     width: 84px;
     height: 84px;
@@ -175,7 +175,7 @@ button {
     flex: 1 1 auto;
     min-width: 0;
     white-space: nowrap;
-    transform: translateY(-2px);
+    transform: translateY(-4px);
   }
 
   .social-icons {
