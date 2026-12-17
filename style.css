@@ -38,11 +38,14 @@ button {
 /* =========================================
    HEADER & HERO
 ========================================= */
+
+.header-bar--top {
+  height: 65px; 
+}
+
 .site-header {
   position: relative;
-  width: 100%;
-  padding-top: 28px;
-  background-color: #000000; 
+  width: 100%; 
   --hero-video-width: 890px;
 }
 
