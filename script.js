@@ -1,5 +1,31 @@
 document.addEventListener("DOMContentLoaded", () => {
-  // 1. BACK TO TOP
+  // ヘッダー動画の音ON/OFF切り替え
+const heroVideo = document.getElementById("heroVideo");
+const heroSoundBtn = document.getElementById("heroSoundBtn");
+
+if (heroVideo && heroSoundBtn) {
+  const iconMuted = heroSoundBtn.querySelector(".icon-muted");
+  const iconSound = heroSoundBtn.querySelector(".icon-sound");
+
+  heroSoundBtn.addEventListener("click", () => {
+    heroVideo.muted = !heroVideo.muted;
+    const isSoundOn = !heroVideo.muted;
+
+    heroSoundBtn.setAttribute("aria-pressed", String(isSoundOn));
+    if (iconMuted && iconSound) {
+      iconMuted.style.display = isSoundOn ? "none" : "block";
+      iconSound.style.display = isSoundOn ? "block" : "none";
+    }
+
+    // 再生を継続
+    if (heroVideo.paused) {
+      heroVideo.play().catch(() => {});
+    }
+  });
+}
+
+
+// 1. BACK TO TOP
   const backToTopBtn = document.getElementById("backToTopBtn");
   if (backToTopBtn) {
     backToTopBtn.addEventListener("click", () => {
