@@ -45,7 +45,9 @@ button {
 .hero-banner {
   position: relative;
   width: 100%;
+  max-width: var(--container-width); /* 画面いっぱい → 980px に抑える */
   height: 420px;
+  margin: 0 auto; /* 中央寄せ */
   background-color: #000000;
   overflow: hidden;
   display: flex;
@@ -59,7 +61,7 @@ button {
   object-fit: cover;
   display: block;
 }
-@media (max-width: 860px) {
+
  @media (max-width: 860px) {
   .hero-banner {
     width: 100%;
