@@ -39,8 +39,11 @@ button {
    HEADER & HERO
 ========================================= */
 .site-header {
+  position: relative;
   width: 100%;
-  --hero-video-width: 890px; 
+  padding-top: 28px; /* ← 画面上部の黒帯の高さ（好みに合わせて調整） */
+  background-color: #000000; /* 上部の黒帯の色（下へははみ出さない） */
+  --hero-video-width: 890px;
 }
 
 .hero-banner {
