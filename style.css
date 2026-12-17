@@ -40,14 +40,14 @@ button {
 ========================================= */
 .site-header {
   width: 100%;
-  background-color: #000000; /* 左右の余白まで黒にする */
+  --hero-video-width: 760px; 
 }
 
 .hero-banner {
   position: relative;
   width: 100%;
   height: 420px;
-  background-color: #000000;
+  background-color: #000000; 
   overflow: hidden;
 }
 
