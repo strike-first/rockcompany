@@ -40,7 +40,7 @@ button {
 ========================================= */
 .site-header {
   width: 100%;
-  --hero-video-width: 1200px; 
+  --hero-video-width: 820px; 
 }
 
 .hero-banner {
@@ -53,9 +53,9 @@ button {
 
 .hero-bg-video {
   width: 100%;
-  max-width: 760px; /* 動画の横幅を抑えて上下の切れを減らす */
+  max-width: var(--hero-video-width); 
   height: 100%;
-  margin: 0 auto; /* 中央寄せ（左右の余白は #000000 の黒になる） */
+  margin: 0 auto; 
   object-fit: cover;
   display: block;
 }
