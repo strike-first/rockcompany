@@ -45,68 +45,47 @@ button {
 .hero-banner {
   position: relative;
   width: 100%;
-  height: 460px; /* PCで16:9を見やすく確保（好みに合わせて調整OK） */
-  background-color: #000000; /* 余白ができたら黒背景 */
+  height: 420px;
+  background-color: #000000;
   overflow: hidden;
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
-@media (max-width: 860px) {
-  .hero-banner {
-    height: auto;
-    aspect-ratio: 16 / 9; /* スマホでも16:9まるまる表示 */
-  }
-}
-
 .hero-bg-video {
   width: 100%;
   height: 100%;
-  object-fit: contain; /* 16:9を切らずに全体表示 */
+  object-fit: cover;
+  display: block;
+}
+@media (max-width: 860px) {
+ @media (max-width: 860px) {
+  .hero-banner {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  .hero-bg-video {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+}
+.hero-bg-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(105%) brightness(92%);
   display: block;
 }
 
 .hero-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.05), rgba(0, 0, 0, 0.25));
-  pointer-events: none; /* 下のボタンや動画操作を邪魔しない */
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.35));
 }
-
-/* 右下の音ON/OFFボタン */
-.hero-sound-btn {
-  position: absolute;
-  right: 16px;
-  bottom: 16px;
-  z-index: 15;
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  border: 1px solid rgba(255, 255, 255, 0.7);
-  background-color: rgba(0, 0, 0, 0.6);
-  color: #ffffff;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0;
-  transition: background-color 0.2s, transform 0.2s;
-}
-
-.hero-sound-btn:hover {
-  background-color: rgba(0, 0, 0, 0.85);
-  transform: scale(1.06);
-}
-
-@media (max-width: 860px) {
-  .hero-sound-btn {
-    right: 10px;
-    bottom: 10px;
-    width: 32px;
-    height: 32px;
-  }
-}
-
 
 .header-bar {
   background-color: var(--bg-dark);
